@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Write",
+    "parent": "Edit"
+  },
+  {
+    "id": "Edit",
+    "parent": "Art"
+  },
+  {
+    "id": "Print",
+    "parent": null
+  },
+  {
+    "id": "Bind",
+    "parent": "Print"
+  }
+]
