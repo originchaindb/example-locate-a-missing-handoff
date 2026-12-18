@@ -1,6 +1,6 @@
 # Locate a missing handoff
 
-**Publishing workflows** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3405) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#locate-a-missing-handoff)
+**Publishing workflows** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3405)
 
 **Which handoff has no receiving team?** A production board promises that every job goes somewhere. A misspelled team can leave a task waiting in a queue nobody owns.
 
